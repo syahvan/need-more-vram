@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-05",
+  "updatedAt": "2026-12-28",
   "currency": "USD",
   "sources": [
     {
@@ -88,7 +88,7 @@
       "region": "ap-southeast-1",
       "onDemandHourly": 32.93646,
       "spotHourly": null,
-      "commit1yHourly": 22.969802
+      "commit1yHourly": 20.881639
     },
     {
       "provider": "aws",
@@ -99,7 +99,7 @@
       "ramGB": 16,
       "region": "ap-southeast-1",
       "onDemandHourly": 0.736,
-      "spotHourly": 0.339033,
+      "spotHourly": 0.361967,
       "commit1yHourly": 0.464
     },
     {
@@ -111,8 +111,8 @@
       "ramGB": 32,
       "region": "ap-southeast-1",
       "onDemandHourly": 1.052,
-      "spotHourly": 0.491733,
-      "commit1yHourly": 0.663
+      "spotHourly": 0.517833,
+      "commit1yHourly": 0.726
     },
     {
       "provider": "aws",
@@ -123,7 +123,7 @@
       "ramGB": 64,
       "region": "ap-southeast-1",
       "onDemandHourly": 1.685,
-      "spotHourly": 0.6516,
+      "spotHourly": 0.690333,
       "commit1yHourly": 1.061
     },
     {
@@ -135,8 +135,8 @@
       "ramGB": 128,
       "region": "ap-southeast-1",
       "onDemandHourly": 3.045,
-      "spotHourly": 0.943467,
-      "commit1yHourly": 2.101
+      "spotHourly": 1.317333,
+      "commit1yHourly": 1.918
     },
     {
       "provider": "aws",
@@ -147,8 +147,8 @@
       "ramGB": 256,
       "region": "ap-southeast-1",
       "onDemandHourly": 6.089,
-      "spotHourly": 1.7566,
-      "commit1yHourly": 3.836
+      "spotHourly": 2.803567,
+      "commit1yHourly": 4.202
     },
     {
       "provider": "aws",
@@ -159,7 +159,7 @@
       "ramGB": 192,
       "region": "ap-southeast-1",
       "onDemandHourly": 5.474,
-      "spotHourly": 1.907633,
+      "spotHourly": 2.347333,
       "commit1yHourly": 3.449
     },
     {
@@ -171,7 +171,7 @@
       "ramGB": 384,
       "region": "ap-southeast-1",
       "onDemandHourly": 10.948,
-      "spotHourly": 3.801467,
+      "spotHourly": 4.7813,
       "commit1yHourly": 6.897
     },
     {
@@ -232,7 +232,7 @@
       "region": "ap-southeast-3",
       "onDemandHourly": 1.69632,
       "spotHourly": 0.407117,
-      "commit1yHourly": 1.17555
+      "commit1yHourly": 1.06868
     },
     {
       "provider": "aws",
@@ -256,7 +256,7 @@
       "region": "ap-southeast-3",
       "onDemandHourly": 3.42623,
       "spotHourly": 0.959344,
-      "commit1yHourly": 2.37438
+      "commit1yHourly": 2.15852
     },
     {
       "provider": "aws",
@@ -268,7 +268,7 @@
       "region": "ap-southeast-3",
       "onDemandHourly": 5.73277,
       "spotHourly": 0.74526,
-      "commit1yHourly": 3.61165
+      "commit1yHourly": 3.97281
     },
     {
       "provider": "aws",
@@ -316,7 +316,7 @@
       "region": "ap-southeast-3",
       "onDemandHourly": 230.93,
       "spotHourly": null,
-      "commit1yHourly": 181.85738
+      "commit1yHourly": 195.71318
     },
     {
       "provider": "aws",
@@ -341,6 +341,18 @@
       "onDemandHourly": 75.9552,
       "spotHourly": null,
       "commit1yHourly": 47.85178
+    },
+    {
+      "provider": "aws",
+      "instanceType": "p5e.48xlarge",
+      "gpuId": "h200-sxm-141gb",
+      "gpuCount": 8,
+      "vcpus": 192,
+      "ramGB": 2048,
+      "region": "ap-southeast-3",
+      "onDemandHourly": 87.34848,
+      "spotHourly": null,
+      "commit1yHourly": 55.02954
     },
     {
       "provider": "aws",
@@ -388,7 +400,7 @@
       "region": "ap-southeast-3",
       "onDemandHourly": 10.02918,
       "spotHourly": null,
-      "commit1yHourly": 6.31838
+      "commit1yHourly": 6.95022
     },
     {
       "provider": "aws",
@@ -400,7 +412,7 @@
       "region": "ap-southeast-3",
       "onDemandHourly": 15.77426,
       "spotHourly": null,
-      "commit1yHourly": 10.93156
+      "commit1yHourly": 9.93778
     },
     {
       "provider": "aws",
@@ -435,7 +447,7 @@
       "ramGB": 1152,
       "region": "us-east-1",
       "onDemandHourly": 21.957642,
-      "spotHourly": 18.3698,
+      "spotHourly": 13.1991,
       "commit1yHourly": 15.313203
     },
     {
@@ -447,8 +459,8 @@
       "ramGB": 1152,
       "region": "us-east-1",
       "onDemandHourly": 27.44705,
-      "spotHourly": 20.0666,
-      "commit1yHourly": 19.141502
+      "spotHourly": 18.14835,
+      "commit1yHourly": 17.401365
     },
     {
       "provider": "aws",
@@ -459,7 +471,7 @@
       "ramGB": 16,
       "region": "us-east-1",
       "onDemandHourly": 1.006,
-      "spotHourly": 0.47994,
+      "spotHourly": 0.6583,
       "commit1yHourly": 0.69716
     },
     {
@@ -471,7 +483,7 @@
       "ramGB": 32,
       "region": "us-east-1",
       "onDemandHourly": 1.212,
-      "spotHourly": 0.88218,
+      "spotHourly": 0.8394,
       "commit1yHourly": 0.83992
     },
     {
@@ -483,8 +495,8 @@
       "ramGB": 64,
       "region": "us-east-1",
       "onDemandHourly": 1.624,
-      "spotHourly": 0.91334,
-      "commit1yHourly": 1.02312
+      "spotHourly": 0.86488,
+      "commit1yHourly": 1.12543
     },
     {
       "provider": "aws",
@@ -495,7 +507,7 @@
       "ramGB": 128,
       "region": "us-east-1",
       "onDemandHourly": 2.448,
-      "spotHourly": 1.21334,
+      "spotHourly": 1.26332,
       "commit1yHourly": 1.54224
     },
     {
@@ -507,7 +519,7 @@
       "ramGB": 256,
       "region": "us-east-1",
       "onDemandHourly": 4.096,
-      "spotHourly": 1.73138,
+      "spotHourly": 1.66842,
       "commit1yHourly": 2.58048
     },
     {
@@ -519,7 +531,7 @@
       "ramGB": 192,
       "region": "us-east-1",
       "onDemandHourly": 5.672,
-      "spotHourly": 4.5082,
+      "spotHourly": 3.34496,
       "commit1yHourly": 3.57336
     },
     {
@@ -531,7 +543,7 @@
       "ramGB": 384,
       "region": "us-east-1",
       "onDemandHourly": 8.144,
-      "spotHourly": 4.76344,
+      "spotHourly": 4.15078,
       "commit1yHourly": 5.13072
     },
     {
@@ -543,7 +555,7 @@
       "ramGB": 768,
       "region": "us-east-1",
       "onDemandHourly": 16.288,
-      "spotHourly": 8.31462,
+      "spotHourly": 8.06116,
       "commit1yHourly": 11.28758
     },
     {
@@ -555,7 +567,7 @@
       "ramGB": 2048,
       "region": "us-east-1",
       "onDemandHourly": 113.9328,
-      "spotHourly": 56.4448,
+      "spotHourly": 67.0251,
       "commit1yHourly": 96.55805
     },
     {
@@ -567,7 +579,7 @@
       "ramGB": 4096,
       "region": "us-east-1",
       "onDemandHourly": 142.416,
-      "spotHourly": 60.272,
+      "spotHourly": 71.4679,
       "commit1yHourly": 120.69756
     },
     {
@@ -579,7 +591,7 @@
       "ramGB": 256,
       "region": "us-east-1",
       "onDemandHourly": 6.88,
-      "spotHourly": 3.33834,
+      "spotHourly": 5.3733,
       "commit1yHourly": 4.76784
     },
     {
@@ -591,8 +603,20 @@
       "ramGB": 2048,
       "region": "us-east-1",
       "onDemandHourly": 55.04,
-      "spotHourly": 26.904583,
+      "spotHourly": 29.655617,
       "commit1yHourly": 38.14272
+    },
+    {
+      "provider": "aws",
+      "instanceType": "p5e.48xlarge",
+      "gpuId": "h200-sxm-141gb",
+      "gpuCount": 8,
+      "vcpus": 192,
+      "ramGB": 2048,
+      "region": "us-east-1",
+      "onDemandHourly": 63.296,
+      "spotHourly": 39.031667,
+      "commit1yHourly": 39.87648
     },
     {
       "provider": "aws",
@@ -603,7 +627,7 @@
       "ramGB": 2048,
       "region": "us-east-1",
       "onDemandHourly": 63.296,
-      "spotHourly": 35.9826,
+      "spotHourly": 40.14535,
       "commit1yHourly": 43.86413
     },
     {
@@ -615,8 +639,8 @@
       "ramGB": 16,
       "region": "us-east-1",
       "onDemandHourly": 0.8048,
-      "spotHourly": 0.60538,
-      "commit1yHourly": 0.57632
+      "spotHourly": 0.6637,
+      "commit1yHourly": 0.52392
     },
     {
       "provider": "aws",
@@ -627,7 +651,7 @@
       "ramGB": 32,
       "region": "us-east-1",
       "onDemandHourly": 0.9776,
-      "spotHourly": 0.90856,
+      "spotHourly": 0.72162,
       "commit1yHourly": 0.63642
     },
     {
@@ -639,8 +663,8 @@
       "ramGB": 64,
       "region": "us-east-1",
       "onDemandHourly": 1.3232,
-      "spotHourly": 0.96162,
-      "commit1yHourly": 0.94754
+      "spotHourly": 0.94314,
+      "commit1yHourly": 0.8614
     },
     {
       "provider": "aws",
@@ -651,8 +675,8 @@
       "ramGB": 128,
       "region": "us-east-1",
       "onDemandHourly": 1.5392,
-      "spotHourly": 0.860375,
-      "commit1yHourly": 1.10222
+      "spotHourly": 0.949225,
+      "commit1yHourly": 1.00202
     },
     {
       "provider": "aws",
@@ -663,8 +687,8 @@
       "ramGB": 128,
       "region": "us-east-1",
       "onDemandHourly": 2.0144,
-      "spotHourly": 1.27716,
-      "commit1yHourly": 1.44251
+      "spotHourly": 1.16276,
+      "commit1yHourly": 1.31137
     },
     {
       "provider": "aws",
@@ -675,8 +699,8 @@
       "ramGB": 256,
       "region": "us-east-1",
       "onDemandHourly": 2.4464,
-      "spotHourly": 1.237825,
-      "commit1yHourly": 1.75187
+      "spotHourly": 1.159475,
+      "commit1yHourly": 1.59261
     },
     {
       "provider": "aws",
@@ -687,8 +711,8 @@
       "ramGB": 256,
       "region": "us-east-1",
       "onDemandHourly": 3.3968,
-      "spotHourly": 1.3301,
-      "commit1yHourly": 2.21132
+      "spotHourly": 1.5998,
+      "commit1yHourly": 2.43245
     },
     {
       "provider": "aws",
@@ -699,7 +723,7 @@
       "ramGB": 192,
       "region": "us-east-1",
       "onDemandHourly": 4.6016,
-      "spotHourly": 3.31056,
+      "spotHourly": 2.44886,
       "commit1yHourly": 2.99564
     },
     {
@@ -711,7 +735,7 @@
       "ramGB": 384,
       "region": "us-east-1",
       "onDemandHourly": 6.6752,
-      "spotHourly": 5.08316,
+      "spotHourly": 3.47844,
       "commit1yHourly": 4.34556
     },
     {
@@ -723,7 +747,7 @@
       "ramGB": 768,
       "region": "us-east-1",
       "onDemandHourly": 13.3504,
-      "spotHourly": 7.8211,
+      "spotHourly": 5.4715,
       "commit1yHourly": 8.69111
     },
     {
@@ -735,7 +759,7 @@
       "ramGB": 32,
       "region": "us-east-1",
       "onDemandHourly": 1.861,
-      "spotHourly": 1.8384,
+      "spotHourly": 1.520575,
       "commit1yHourly": 1.28967
     },
     {
@@ -747,8 +771,8 @@
       "ramGB": 64,
       "region": "us-east-1",
       "onDemandHourly": 2.24208,
-      "spotHourly": 2.2149,
-      "commit1yHourly": 1.41251
+      "spotHourly": 1.9462,
+      "commit1yHourly": 1.55376
     },
     {
       "provider": "aws",
@@ -759,7 +783,7 @@
       "ramGB": 128,
       "region": "us-east-1",
       "onDemandHourly": 3.00424,
-      "spotHourly": 2.4329,
+      "spotHourly": 1.8854,
       "commit1yHourly": 2.08194
     },
     {
@@ -771,8 +795,8 @@
       "ramGB": 256,
       "region": "us-east-1",
       "onDemandHourly": 4.52856,
-      "spotHourly": 1.625775,
-      "commit1yHourly": 3.13829
+      "spotHourly": 2.2087,
+      "commit1yHourly": 2.85299
     },
     {
       "provider": "aws",
@@ -783,8 +807,8 @@
       "ramGB": 512,
       "region": "us-east-1",
       "onDemandHourly": 7.57719,
-      "spotHourly": 2.2358,
-      "commit1yHourly": 5.25099
+      "spotHourly": 2.982075,
+      "commit1yHourly": 4.77363
     },
     {
       "provider": "aws",
@@ -795,8 +819,8 @@
       "ramGB": 384,
       "region": "us-east-1",
       "onDemandHourly": 10.49264,
-      "spotHourly": 8.108025,
-      "commit1yHourly": 6.61036
+      "spotHourly": 5.7568,
+      "commit1yHourly": 7.2714
     },
     {
       "provider": "aws",
@@ -807,8 +831,8 @@
       "ramGB": 768,
       "region": "us-east-1",
       "onDemandHourly": 15.06559,
-      "spotHourly": 10.17285,
-      "commit1yHourly": 9.49132
+      "spotHourly": 9.748675,
+      "commit1yHourly": 10.44045
     },
     {
       "provider": "aws",
@@ -819,7 +843,7 @@
       "ramGB": 1536,
       "region": "us-east-1",
       "onDemandHourly": 30.13118,
-      "spotHourly": 19.13095,
+      "spotHourly": 15.317775,
       "commit1yHourly": 18.98264
     },
     {
@@ -831,7 +855,7 @@
       "ramGB": 32,
       "region": "us-east-1",
       "onDemandHourly": 2.52,
-      "spotHourly": 0.58245,
+      "spotHourly": 1.010925,
       "commit1yHourly": 1.5876
     },
     {
@@ -843,8 +867,8 @@
       "ramGB": 64,
       "region": "us-east-1",
       "onDemandHourly": 3.04208,
-      "spotHourly": 0.676575,
-      "commit1yHourly": 2.10816
+      "spotHourly": 0.99135,
+      "commit1yHourly": 1.91651
     },
     {
       "provider": "aws",
@@ -855,8 +879,8 @@
       "ramGB": 128,
       "region": "us-east-1",
       "onDemandHourly": 4.08624,
-      "spotHourly": 0.947775,
-      "commit1yHourly": 2.83176
+      "spotHourly": 1.242675,
+      "commit1yHourly": 2.57433
     },
     {
       "provider": "aws",
@@ -867,8 +891,8 @@
       "ramGB": 192,
       "region": "us-east-1",
       "onDemandHourly": 7.12832,
-      "spotHourly": 1.185375,
-      "commit1yHourly": 4.93993
+      "spotHourly": 1.44215,
+      "commit1yHourly": 4.49084
     },
     {
       "provider": "aws",
@@ -879,8 +903,8 @@
       "ramGB": 384,
       "region": "us-east-1",
       "onDemandHourly": 14.25664,
-      "spotHourly": 2.115825,
-      "commit1yHourly": 9.87985
+      "spotHourly": 3.4478,
+      "commit1yHourly": 8.98168
     },
     {
       "provider": "aws",
@@ -891,7 +915,7 @@
       "ramGB": 768,
       "region": "us-east-1",
       "onDemandHourly": 28.51328,
-      "spotHourly": 5.47205,
+      "spotHourly": 11.076625,
       "commit1yHourly": 19.7597
     },
     {
@@ -903,8 +927,8 @@
       "ramGB": 64,
       "region": "us-east-1",
       "onDemandHourly": 3.36312,
-      "spotHourly": 2.03,
-      "commit1yHourly": 2.33064
+      "spotHourly": 2.573033,
+      "commit1yHourly": 2.11877
     },
     {
       "provider": "aws",
@@ -915,8 +939,8 @@
       "ramGB": 128,
       "region": "us-east-1",
       "onDemandHourly": 3.99816,
-      "spotHourly": 1.92215,
-      "commit1yHourly": 2.51884
+      "spotHourly": 2.7325,
+      "commit1yHourly": 2.77072
     },
     {
       "provider": "aws",
@@ -927,8 +951,8 @@
       "ramGB": 256,
       "region": "us-east-1",
       "onDemandHourly": 5.26824,
-      "spotHourly": 3.2542,
-      "commit1yHourly": 3.65089
+      "spotHourly": 3.679867,
+      "commit1yHourly": 3.31899
     },
     {
       "provider": "aws",
@@ -939,7 +963,7 @@
       "ramGB": 512,
       "region": "us-east-1",
       "onDemandHourly": 8.28608,
-      "spotHourly": 5.77705,
+      "spotHourly": 5.644367,
       "commit1yHourly": 5.74225
     },
     {
@@ -951,7 +975,7 @@
       "ramGB": 1024,
       "region": "us-east-1",
       "onDemandHourly": 16.57216,
-      "spotHourly": 7.12635,
+      "spotHourly": 9.5784,
       "commit1yHourly": 10.44046
     },
     {
@@ -963,7 +987,7 @@
       "ramGB": 2048,
       "region": "us-east-1",
       "onDemandHourly": 33.14432,
-      "spotHourly": 19.9135,
+      "spotHourly": 16.1422,
       "commit1yHourly": 22.96901
     },
     {
@@ -975,7 +999,7 @@
       "ramGB": 16,
       "region": "us-east-1",
       "onDemandHourly": 0.526,
-      "spotHourly": 0.28016,
+      "spotHourly": 0.26966,
       "commit1yHourly": 0.331
     },
     {
@@ -987,8 +1011,8 @@
       "ramGB": 32,
       "region": "us-east-1",
       "onDemandHourly": 0.752,
-      "spotHourly": 0.30164,
-      "commit1yHourly": 0.519
+      "spotHourly": 0.35904,
+      "commit1yHourly": 0.474
     },
     {
       "provider": "aws",
@@ -999,7 +1023,7 @@
       "ramGB": 64,
       "region": "us-east-1",
       "onDemandHourly": 1.204,
-      "spotHourly": 0.50888,
+      "spotHourly": 0.58068,
       "commit1yHourly": 0.831
     },
     {
@@ -1011,8 +1035,8 @@
       "ramGB": 128,
       "region": "us-east-1",
       "onDemandHourly": 2.176,
-      "spotHourly": 0.7512,
-      "commit1yHourly": 1.501
+      "spotHourly": 1.00246,
+      "commit1yHourly": 1.371
     },
     {
       "provider": "aws",
@@ -1023,7 +1047,7 @@
       "ramGB": 256,
       "region": "us-east-1",
       "onDemandHourly": 4.352,
-      "spotHourly": 1.50168,
+      "spotHourly": 1.7671,
       "commit1yHourly": 2.742
     },
     {
@@ -1035,7 +1059,7 @@
       "ramGB": 192,
       "region": "us-east-1",
       "onDemandHourly": 3.912,
-      "spotHourly": 1.52778,
+      "spotHourly": 1.86662,
       "commit1yHourly": 2.699
     },
     {
@@ -1047,7 +1071,7 @@
       "ramGB": 384,
       "region": "us-east-1",
       "onDemandHourly": 7.824,
-      "spotHourly": 4.95862,
+      "spotHourly": 4.94128,
       "commit1yHourly": 4.929
     },
     {
@@ -1095,7 +1119,7 @@
       "ramGB": 768,
       "region": "us-east-1",
       "onDemandHourly": 31.212,
-      "spotHourly": 3.6256,
+      "spotHourly": 5.50305,
       "commit1yHourly": 19.215
     },
     {
@@ -1107,7 +1131,7 @@
       "ramGB": 1152,
       "region": "us-west-2",
       "onDemandHourly": 21.95764,
-      "spotHourly": 12.618475,
+      "spotHourly": 12.1245,
       "commit1yHourly": 13.921092
     },
     {
@@ -1119,8 +1143,8 @@
       "ramGB": 1152,
       "region": "us-west-2",
       "onDemandHourly": 27.44705,
-      "spotHourly": 18.5526,
-      "commit1yHourly": 19.141502
+      "spotHourly": 16.726467,
+      "commit1yHourly": 17.401365
     },
     {
       "provider": "aws",
@@ -1131,8 +1155,8 @@
       "ramGB": 16,
       "region": "us-west-2",
       "onDemandHourly": 1.006,
-      "spotHourly": 0.493467,
-      "commit1yHourly": 0.69716
+      "spotHourly": 0.536433,
+      "commit1yHourly": 0.63378
     },
     {
       "provider": "aws",
@@ -1143,7 +1167,7 @@
       "ramGB": 32,
       "region": "us-west-2",
       "onDemandHourly": 1.212,
-      "spotHourly": 0.516133,
+      "spotHourly": 0.843667,
       "commit1yHourly": 0.76356
     },
     {
@@ -1155,7 +1179,7 @@
       "ramGB": 64,
       "region": "us-west-2",
       "onDemandHourly": 1.624,
-      "spotHourly": 0.758033,
+      "spotHourly": 0.7578,
       "commit1yHourly": 1.02312
     },
     {
@@ -1167,8 +1191,8 @@
       "ramGB": 128,
       "region": "us-west-2",
       "onDemandHourly": 2.448,
-      "spotHourly": 0.9778,
-      "commit1yHourly": 1.54224
+      "spotHourly": 1.068267,
+      "commit1yHourly": 1.69646
     },
     {
       "provider": "aws",
@@ -1179,7 +1203,7 @@
       "ramGB": 256,
       "region": "us-west-2",
       "onDemandHourly": 4.096,
-      "spotHourly": 1.2526,
+      "spotHourly": 1.304133,
       "commit1yHourly": 2.58048
     },
     {
@@ -1191,8 +1215,8 @@
       "ramGB": 192,
       "region": "us-west-2",
       "onDemandHourly": 5.672,
-      "spotHourly": 4.012933,
-      "commit1yHourly": 3.9307
+      "spotHourly": 3.1051,
+      "commit1yHourly": 3.57336
     },
     {
       "provider": "aws",
@@ -1203,7 +1227,7 @@
       "ramGB": 384,
       "region": "us-west-2",
       "onDemandHourly": 8.144,
-      "spotHourly": 3.097233,
+      "spotHourly": 2.9414,
       "commit1yHourly": 5.13072
     },
     {
@@ -1215,8 +1239,8 @@
       "ramGB": 768,
       "region": "us-west-2",
       "onDemandHourly": 16.288,
-      "spotHourly": 7.597767,
-      "commit1yHourly": 11.28758
+      "spotHourly": 8.6236,
+      "commit1yHourly": 10.26144
     },
     {
       "provider": "aws",
@@ -1227,7 +1251,7 @@
       "ramGB": 2048,
       "region": "us-west-2",
       "onDemandHourly": 113.9328,
-      "spotHourly": 51.8943,
+      "spotHourly": 63.5326,
       "commit1yHourly": 89.72208
     },
     {
@@ -1239,7 +1263,7 @@
       "ramGB": 4096,
       "region": "us-west-2",
       "onDemandHourly": 142.416,
-      "spotHourly": 65.4649,
+      "spotHourly": 64.8901,
       "commit1yHourly": 112.1526
     },
     {
@@ -1251,8 +1275,8 @@
       "ramGB": 256,
       "region": "us-west-2",
       "onDemandHourly": 6.88,
-      "spotHourly": 3.36895,
-      "commit1yHourly": 4.3344
+      "spotHourly": 4.741,
+      "commit1yHourly": 4.76784
     },
     {
       "provider": "aws",
@@ -1263,8 +1287,20 @@
       "ramGB": 2048,
       "region": "us-west-2",
       "onDemandHourly": 55.04,
-      "spotHourly": 26.024625,
+      "spotHourly": 25.68505,
       "commit1yHourly": 38.14272
+    },
+    {
+      "provider": "aws",
+      "instanceType": "p5e.48xlarge",
+      "gpuId": "h200-sxm-141gb",
+      "gpuCount": 8,
+      "vcpus": 192,
+      "ramGB": 2048,
+      "region": "us-west-2",
+      "onDemandHourly": 63.296,
+      "spotHourly": 34.8323,
+      "commit1yHourly": 39.87648
     },
     {
       "provider": "aws",
@@ -1275,7 +1311,7 @@
       "ramGB": 2048,
       "region": "us-west-2",
       "onDemandHourly": 63.296,
-      "spotHourly": 32.906167,
+      "spotHourly": 39.9939,
       "commit1yHourly": 43.86413
     },
     {
@@ -1287,7 +1323,7 @@
       "ramGB": 16,
       "region": "us-west-2",
       "onDemandHourly": 0.8048,
-      "spotHourly": 0.4919,
+      "spotHourly": 0.598225,
       "commit1yHourly": 0.52392
     },
     {
@@ -1299,8 +1335,8 @@
       "ramGB": 32,
       "region": "us-west-2",
       "onDemandHourly": 0.9776,
-      "spotHourly": 0.73505,
-      "commit1yHourly": 0.63642
+      "spotHourly": 0.732875,
+      "commit1yHourly": 0.70006
     },
     {
       "provider": "aws",
@@ -1311,7 +1347,7 @@
       "ramGB": 64,
       "region": "us-west-2",
       "onDemandHourly": 1.3232,
-      "spotHourly": 0.88225,
+      "spotHourly": 0.71705,
       "commit1yHourly": 0.8614
     },
     {
@@ -1323,7 +1359,7 @@
       "ramGB": 128,
       "region": "us-west-2",
       "onDemandHourly": 1.5392,
-      "spotHourly": 0.6436,
+      "spotHourly": 0.870725,
       "commit1yHourly": 1.00202
     },
     {
@@ -1335,8 +1371,8 @@
       "ramGB": 128,
       "region": "us-west-2",
       "onDemandHourly": 2.0144,
-      "spotHourly": 0.911125,
-      "commit1yHourly": 1.31137
+      "spotHourly": 1.107075,
+      "commit1yHourly": 1.44251
     },
     {
       "provider": "aws",
@@ -1347,7 +1383,7 @@
       "ramGB": 256,
       "region": "us-west-2",
       "onDemandHourly": 2.4464,
-      "spotHourly": 0.826675,
+      "spotHourly": 0.847225,
       "commit1yHourly": 1.59261
     },
     {
@@ -1359,7 +1395,7 @@
       "ramGB": 256,
       "region": "us-west-2",
       "onDemandHourly": 3.3968,
-      "spotHourly": 1.470025,
+      "spotHourly": 2.18305,
       "commit1yHourly": 2.43245
     },
     {
@@ -1371,7 +1407,7 @@
       "ramGB": 192,
       "region": "us-west-2",
       "onDemandHourly": 4.6016,
-      "spotHourly": 3.648875,
+      "spotHourly": 2.23695,
       "commit1yHourly": 2.99564
     },
     {
@@ -1383,7 +1419,7 @@
       "ramGB": 384,
       "region": "us-west-2",
       "onDemandHourly": 6.6752,
-      "spotHourly": 3.14455,
+      "spotHourly": 4.06105,
       "commit1yHourly": 4.78011
     },
     {
@@ -1395,7 +1431,7 @@
       "ramGB": 768,
       "region": "us-west-2",
       "onDemandHourly": 13.3504,
-      "spotHourly": 7.184775,
+      "spotHourly": 5.18375,
       "commit1yHourly": 8.69111
     },
     {
@@ -1407,7 +1443,7 @@
       "ramGB": 32,
       "region": "us-west-2",
       "onDemandHourly": 1.861,
-      "spotHourly": 1.825925,
+      "spotHourly": 1.5496,
       "commit1yHourly": 1.28967
     },
     {
@@ -1419,7 +1455,7 @@
       "ramGB": 64,
       "region": "us-west-2",
       "onDemandHourly": 2.24208,
-      "spotHourly": 1.986725,
+      "spotHourly": 1.823525,
       "commit1yHourly": 1.55376
     },
     {
@@ -1431,8 +1467,8 @@
       "ramGB": 128,
       "region": "us-west-2",
       "onDemandHourly": 3.00424,
-      "spotHourly": 2.466075,
-      "commit1yHourly": 2.08194
+      "spotHourly": 2.520925,
+      "commit1yHourly": 1.89267
     },
     {
       "provider": "aws",
@@ -1443,8 +1479,8 @@
       "ramGB": 256,
       "region": "us-west-2",
       "onDemandHourly": 4.52856,
-      "spotHourly": 2.503325,
-      "commit1yHourly": 2.85299
+      "spotHourly": 2.550825,
+      "commit1yHourly": 3.13829
     },
     {
       "provider": "aws",
@@ -1455,7 +1491,7 @@
       "ramGB": 512,
       "region": "us-west-2",
       "onDemandHourly": 7.57719,
-      "spotHourly": 3.3051,
+      "spotHourly": 3.55805,
       "commit1yHourly": 5.25099
     },
     {
@@ -1467,8 +1503,8 @@
       "ramGB": 384,
       "region": "us-west-2",
       "onDemandHourly": 10.49264,
-      "spotHourly": 9.005275,
-      "commit1yHourly": 7.2714
+      "spotHourly": 8.693075,
+      "commit1yHourly": 6.61036
     },
     {
       "provider": "aws",
@@ -1479,8 +1515,8 @@
       "ramGB": 768,
       "region": "us-west-2",
       "onDemandHourly": 15.06559,
-      "spotHourly": 12.214175,
-      "commit1yHourly": 9.49132
+      "spotHourly": 13.33935,
+      "commit1yHourly": 10.44045
     },
     {
       "provider": "aws",
@@ -1491,7 +1527,7 @@
       "ramGB": 1536,
       "region": "us-west-2",
       "onDemandHourly": 30.13118,
-      "spotHourly": 21.9442,
+      "spotHourly": 20.684775,
       "commit1yHourly": 18.98264
     },
     {
@@ -1503,8 +1539,8 @@
       "ramGB": 32,
       "region": "us-west-2",
       "onDemandHourly": 2.52,
-      "spotHourly": 0.783125,
-      "commit1yHourly": 1.99584
+      "spotHourly": 1.088925,
+      "commit1yHourly": 1.8144
     },
     {
       "provider": "aws",
@@ -1515,7 +1551,7 @@
       "ramGB": 64,
       "region": "us-west-2",
       "onDemandHourly": 3.04208,
-      "spotHourly": 0.912175,
+      "spotHourly": 1.25565,
       "commit1yHourly": 2.1903
     },
     {
@@ -1527,8 +1563,8 @@
       "ramGB": 128,
       "region": "us-west-2",
       "onDemandHourly": 4.08624,
-      "spotHourly": 1.0837,
-      "commit1yHourly": 2.94209
+      "spotHourly": 1.55535,
+      "commit1yHourly": 3.2363
     },
     {
       "provider": "aws",
@@ -1539,7 +1575,7 @@
       "ramGB": 192,
       "region": "us-west-2",
       "onDemandHourly": 7.12832,
-      "spotHourly": 2.13025,
+      "spotHourly": 1.931425,
       "commit1yHourly": 5.64563
     },
     {
@@ -1551,7 +1587,7 @@
       "ramGB": 384,
       "region": "us-west-2",
       "onDemandHourly": 14.25664,
-      "spotHourly": 4.337275,
+      "spotHourly": 4.78,
       "commit1yHourly": 11.29126
     },
     {
@@ -1563,8 +1599,8 @@
       "ramGB": 768,
       "region": "us-west-2",
       "onDemandHourly": 28.51328,
-      "spotHourly": 7.556025,
-      "commit1yHourly": 20.52956
+      "spotHourly": 10.93645,
+      "commit1yHourly": 22.58252
     },
     {
       "provider": "aws",
@@ -1575,7 +1611,7 @@
       "ramGB": 64,
       "region": "us-west-2",
       "onDemandHourly": 3.36312,
-      "spotHourly": 2.72165,
+      "spotHourly": 1.53125,
       "commit1yHourly": 2.33064
     },
     {
@@ -1587,7 +1623,7 @@
       "ramGB": 128,
       "region": "us-west-2",
       "onDemandHourly": 3.99816,
-      "spotHourly": 3.406625,
+      "spotHourly": 2.980075,
       "commit1yHourly": 2.77072
     },
     {
@@ -1599,7 +1635,7 @@
       "ramGB": 256,
       "region": "us-west-2",
       "onDemandHourly": 5.26824,
-      "spotHourly": 3.9034,
+      "spotHourly": 4.2069,
       "commit1yHourly": 3.65089
     },
     {
@@ -1611,8 +1647,8 @@
       "ramGB": 512,
       "region": "us-west-2",
       "onDemandHourly": 8.28608,
-      "spotHourly": 7.61825,
-      "commit1yHourly": 5.22023
+      "spotHourly": 5.08195,
+      "commit1yHourly": 5.74225
     },
     {
       "provider": "aws",
@@ -1623,8 +1659,8 @@
       "ramGB": 1024,
       "region": "us-west-2",
       "onDemandHourly": 16.57216,
-      "spotHourly": 13.19885,
-      "commit1yHourly": 11.48451
+      "spotHourly": 12.055475,
+      "commit1yHourly": 10.44046
     },
     {
       "provider": "aws",
@@ -1635,7 +1671,7 @@
       "ramGB": 2048,
       "region": "us-west-2",
       "onDemandHourly": 33.14432,
-      "spotHourly": 29.1719,
+      "spotHourly": 19.723025,
       "commit1yHourly": 20.88092
     },
     {
@@ -1647,7 +1683,7 @@
       "ramGB": 16,
       "region": "us-west-2",
       "onDemandHourly": 0.526,
-      "spotHourly": 0.234467,
+      "spotHourly": 0.247,
       "commit1yHourly": 0.363
     },
     {
@@ -1659,7 +1695,7 @@
       "ramGB": 32,
       "region": "us-west-2",
       "onDemandHourly": 0.752,
-      "spotHourly": 0.321,
+      "spotHourly": 0.358433,
       "commit1yHourly": 0.519
     },
     {
@@ -1671,8 +1707,8 @@
       "ramGB": 64,
       "region": "us-west-2",
       "onDemandHourly": 1.204,
-      "spotHourly": 0.445933,
-      "commit1yHourly": 0.759
+      "spotHourly": 0.5113,
+      "commit1yHourly": 0.831
     },
     {
       "provider": "aws",
@@ -1683,7 +1719,7 @@
       "ramGB": 128,
       "region": "us-west-2",
       "onDemandHourly": 2.176,
-      "spotHourly": 0.788633,
+      "spotHourly": 1.015867,
       "commit1yHourly": 1.501
     },
     {
@@ -1695,7 +1731,7 @@
       "ramGB": 256,
       "region": "us-west-2",
       "onDemandHourly": 4.352,
-      "spotHourly": 1.354133,
+      "spotHourly": 1.598267,
       "commit1yHourly": 2.742
     },
     {
@@ -1707,7 +1743,7 @@
       "ramGB": 192,
       "region": "us-west-2",
       "onDemandHourly": 3.912,
-      "spotHourly": 1.5418,
+      "spotHourly": 1.8291,
       "commit1yHourly": 2.465
     },
     {
@@ -1719,7 +1755,7 @@
       "ramGB": 384,
       "region": "us-west-2",
       "onDemandHourly": 7.824,
-      "spotHourly": 4.577533,
+      "spotHourly": 4.0978,
       "commit1yHourly": 4.929
     },
     {
@@ -1767,7 +1803,7 @@
       "ramGB": 768,
       "region": "us-west-2",
       "onDemandHourly": 31.212,
-      "spotHourly": 8.4561,
+      "spotHourly": 5.4785,
       "commit1yHourly": 19.215
     },
     {
@@ -1839,7 +1875,7 @@
       "ramGB": 170,
       "region": "asia-southeast1",
       "onDemandHourly": 6.247685,
-      "spotHourly": 3.485317,
+      "spotHourly": 3.744406,
       "commit1yHourly": null
     },
     {
@@ -1851,7 +1887,7 @@
       "ramGB": 340,
       "region": "asia-southeast1",
       "onDemandHourly": 12.495371,
-      "spotHourly": 6.970633,
+      "spotHourly": 7.488812,
       "commit1yHourly": null
     },
     {
@@ -1863,7 +1899,7 @@
       "ramGB": 680,
       "region": "asia-southeast1",
       "onDemandHourly": 24.990742,
-      "spotHourly": 13.941267,
+      "spotHourly": 14.977623,
       "commit1yHourly": null
     },
     {
@@ -1875,7 +1911,7 @@
       "ramGB": 1360,
       "region": "asia-southeast1",
       "onDemandHourly": 49.981484,
-      "spotHourly": 27.882534,
+      "spotHourly": 29.955246,
       "commit1yHourly": null
     },
     {
@@ -1887,7 +1923,7 @@
       "ramGB": 234,
       "region": "asia-southeast1",
       "onDemandHourly": null,
-      "spotHourly": 8.567369,
+      "spotHourly": 5.982796,
       "commit1yHourly": null
     },
     {
@@ -1899,7 +1935,7 @@
       "ramGB": 468,
       "region": "asia-southeast1",
       "onDemandHourly": null,
-      "spotHourly": 17.134739,
+      "spotHourly": 11.965591,
       "commit1yHourly": null
     },
     {
@@ -1911,7 +1947,7 @@
       "ramGB": 936,
       "region": "asia-southeast1",
       "onDemandHourly": null,
-      "spotHourly": 34.269478,
+      "spotHourly": 23.931182,
       "commit1yHourly": null
     },
     {
@@ -1923,7 +1959,7 @@
       "ramGB": 1872,
       "region": "asia-southeast1",
       "onDemandHourly": 114.278293,
-      "spotHourly": 68.538955,
+      "spotHourly": 47.862364,
       "commit1yHourly": 79.279741
     },
     {
@@ -1935,7 +1971,7 @@
       "ramGB": 1872,
       "region": "asia-southeast1",
       "onDemandHourly": 119.974645,
-      "spotHourly": 71.956555,
+      "spotHourly": 65.990364,
       "commit1yHourly": 82.553504
     },
     {
@@ -2043,7 +2079,7 @@
       "ramGB": 180,
       "region": "asia-southeast1",
       "onDemandHourly": 5.399916,
-      "spotHourly": 2.3935,
+      "spotHourly": 2.39202,
       "commit1yHourly": 3.726
     },
     {
@@ -2055,7 +2091,7 @@
       "ramGB": 360,
       "region": "asia-southeast1",
       "onDemandHourly": 10.799832,
-      "spotHourly": 4.787,
+      "spotHourly": 4.78404,
       "commit1yHourly": 7.452
     },
     {
@@ -2067,7 +2103,7 @@
       "ramGB": 720,
       "region": "asia-southeast1",
       "onDemandHourly": 21.599664,
-      "spotHourly": 9.574,
+      "spotHourly": 9.56808,
       "commit1yHourly": 14.904
     },
     {
@@ -2079,7 +2115,7 @@
       "ramGB": 1440,
       "region": "asia-southeast1",
       "onDemandHourly": 43.199328,
-      "spotHourly": 19.148,
+      "spotHourly": 19.13616,
       "commit1yHourly": 29.808
     },
     {
@@ -2091,7 +2127,7 @@
       "ramGB": 180,
       "region": "asia-southeast2",
       "onDemandHourly": 5.84959,
-      "spotHourly": 2.61768,
+      "spotHourly": 2.79718,
       "commit1yHourly": 4.175286
     },
     {
@@ -2103,7 +2139,7 @@
       "ramGB": 360,
       "region": "asia-southeast2",
       "onDemandHourly": 11.69918,
-      "spotHourly": 5.23536,
+      "spotHourly": 5.59436,
       "commit1yHourly": 8.350572
     },
     {
@@ -2115,7 +2151,7 @@
       "ramGB": 720,
       "region": "asia-southeast2",
       "onDemandHourly": 23.39836,
-      "spotHourly": 10.47072,
+      "spotHourly": 11.18872,
       "commit1yHourly": 16.701144
     },
     {
@@ -2127,7 +2163,7 @@
       "ramGB": 1440,
       "region": "asia-southeast2",
       "onDemandHourly": 46.79672,
-      "spotHourly": 20.94144,
+      "spotHourly": 22.37744,
       "commit1yHourly": 33.402288
     },
     {
@@ -2199,7 +2235,7 @@
       "ramGB": 170,
       "region": "us-central1",
       "onDemandHourly": 5.068798,
-      "spotHourly": 3.041238,
+      "spotHourly": 3.041135,
       "commit1yHourly": null
     },
     {
@@ -2211,7 +2247,7 @@
       "ramGB": 340,
       "region": "us-central1",
       "onDemandHourly": 10.137596,
-      "spotHourly": 6.082475,
+      "spotHourly": 6.08227,
       "commit1yHourly": null
     },
     {
@@ -2223,7 +2259,7 @@
       "ramGB": 680,
       "region": "us-central1",
       "onDemandHourly": 20.275192,
-      "spotHourly": 12.16495,
+      "spotHourly": 12.164539,
       "commit1yHourly": null
     },
     {
@@ -2235,7 +2271,7 @@
       "ramGB": 1360,
       "region": "us-central1",
       "onDemandHourly": 40.550383,
-      "spotHourly": 24.3299,
+      "spotHourly": 24.329078,
       "commit1yHourly": null
     },
     {
@@ -2247,7 +2283,7 @@
       "ramGB": 3968,
       "region": "us-central1",
       "onDemandHourly": null,
-      "spotHourly": 39.6336,
+      "spotHourly": 45.7768,
       "commit1yHourly": 88.9272
     },
     {
@@ -2259,7 +2295,7 @@
       "ramGB": 234,
       "region": "us-central1",
       "onDemandHourly": null,
-      "spotHourly": 6.620287,
+      "spotHourly": 6.587558,
       "commit1yHourly": null
     },
     {
@@ -2271,7 +2307,7 @@
       "ramGB": 468,
       "region": "us-central1",
       "onDemandHourly": null,
-      "spotHourly": 13.240574,
+      "spotHourly": 13.175115,
       "commit1yHourly": null
     },
     {
@@ -2283,7 +2319,7 @@
       "ramGB": 936,
       "region": "us-central1",
       "onDemandHourly": null,
-      "spotHourly": 26.481148,
+      "spotHourly": 26.35023,
       "commit1yHourly": null
     },
     {
@@ -2295,7 +2331,7 @@
       "ramGB": 1872,
       "region": "us-central1",
       "onDemandHourly": 88.49,
-      "spotHourly": 52.962297,
+      "spotHourly": 52.700461,
       "commit1yHourly": 61.383672
     },
     {
@@ -2307,7 +2343,7 @@
       "ramGB": 1872,
       "region": "us-central1",
       "onDemandHourly": 93.400713,
-      "spotHourly": 53.099243,
+      "spotHourly": 52.595069,
       "commit1yHourly": 64.206559
     },
     {
@@ -2319,7 +2355,7 @@
       "ramGB": 2952,
       "region": "us-central1",
       "onDemandHourly": null,
-      "spotHourly": 50.834997,
+      "spotHourly": 50.871161,
       "commit1yHourly": 58.471933
     },
     {
@@ -2331,7 +2367,7 @@
       "ramGB": 16,
       "region": "us-central1",
       "onDemandHourly": 0.706832,
-      "spotHourly": 0.424056,
+      "spotHourly": 0.423016,
       "commit1yHourly": 0.445304
     },
     {
@@ -2343,7 +2379,7 @@
       "ramGB": 32,
       "region": "us-central1",
       "onDemandHourly": 0.853624,
-      "spotHourly": 0.512112,
+      "spotHourly": 0.510832,
       "commit1yHourly": 0.537783
     },
     {
@@ -2355,7 +2391,7 @@
       "ramGB": 48,
       "region": "us-central1",
       "onDemandHourly": 1.000416,
-      "spotHourly": 0.600168,
+      "spotHourly": 0.598648,
       "commit1yHourly": 0.630262
     },
     {
@@ -2367,7 +2403,7 @@
       "ramGB": 64,
       "region": "us-central1",
       "onDemandHourly": 1.147208,
-      "spotHourly": 0.688224,
+      "spotHourly": 0.686464,
       "commit1yHourly": 0.722741
     },
     {
@@ -2379,7 +2415,7 @@
       "ramGB": 128,
       "region": "us-central1",
       "onDemandHourly": 1.734376,
-      "spotHourly": 1.040448,
+      "spotHourly": 1.037728,
       "commit1yHourly": 1.092657
     },
     {
@@ -2391,7 +2427,7 @@
       "ramGB": 96,
       "region": "us-central1",
       "onDemandHourly": 2.000833,
-      "spotHourly": 1.200336,
+      "spotHourly": 1.197296,
       "commit1yHourly": 1.260525
     },
     {
@@ -2403,7 +2439,7 @@
       "ramGB": 192,
       "region": "us-central1",
       "onDemandHourly": 4.001665,
-      "spotHourly": 2.400672,
+      "spotHourly": 2.394592,
       "commit1yHourly": 2.521049
     },
     {
@@ -2415,7 +2451,7 @@
       "ramGB": 384,
       "region": "us-central1",
       "onDemandHourly": 8.00333,
-      "spotHourly": 4.801344,
+      "spotHourly": 4.789184,
       "commit1yHourly": 5.042098
     },
     {
@@ -2427,7 +2463,7 @@
       "ramGB": 180,
       "region": "us-central1",
       "onDemandHourly": 4.49993,
-      "spotHourly": 1.77164,
+      "spotHourly": 1.78458,
       "commit1yHourly": 3.105
     },
     {
@@ -2439,7 +2475,7 @@
       "ramGB": 360,
       "region": "us-central1",
       "onDemandHourly": 8.99986,
-      "spotHourly": 3.54328,
+      "spotHourly": 3.56916,
       "commit1yHourly": 6.21
     },
     {
@@ -2451,7 +2487,7 @@
       "ramGB": 720,
       "region": "us-central1",
       "onDemandHourly": 17.99972,
-      "spotHourly": 7.08656,
+      "spotHourly": 7.13832,
       "commit1yHourly": 12.42
     },
     {
@@ -2463,7 +2499,7 @@
       "ramGB": 1440,
       "region": "us-central1",
       "onDemandHourly": 35.99944,
-      "spotHourly": 14.17312,
+      "spotHourly": 14.27664,
       "commit1yHourly": 24.84
     },
     {
@@ -2655,7 +2691,7 @@
       "ramGB": 1872,
       "region": "us-east4",
       "onDemandHourly": 92.937588,
-      "spotHourly": 35.275477,
+      "spotHourly": 41.047477,
       "commit1yHourly": 63.943375
     },
     {
@@ -2667,7 +2703,7 @@
       "ramGB": 16,
       "region": "us-east4",
       "onDemandHourly": 0.704518,
-      "spotHourly": 0.375872,
+      "spotHourly": 0.37288,
       "commit1yHourly": 0.443846
     },
     {
@@ -2679,7 +2715,7 @@
       "ramGB": 32,
       "region": "us-east4",
       "onDemandHourly": 0.850829,
-      "spotHourly": 0.453944,
+      "spotHourly": 0.45036,
       "commit1yHourly": 0.536022
     },
     {
@@ -2691,7 +2727,7 @@
       "ramGB": 48,
       "region": "us-east4",
       "onDemandHourly": 0.997141,
-      "spotHourly": 0.532016,
+      "spotHourly": 0.52784,
       "commit1yHourly": 0.628199
     },
     {
@@ -2703,7 +2739,7 @@
       "ramGB": 64,
       "region": "us-east4",
       "onDemandHourly": 1.143452,
-      "spotHourly": 0.610088,
+      "spotHourly": 0.60532,
       "commit1yHourly": 0.720375
     },
     {
@@ -2715,7 +2751,7 @@
       "ramGB": 128,
       "region": "us-east4",
       "onDemandHourly": 1.728697,
-      "spotHourly": 0.922376,
+      "spotHourly": 0.91524,
       "commit1yHourly": 1.089079
     },
     {
@@ -2727,7 +2763,7 @@
       "ramGB": 96,
       "region": "us-east4",
       "onDemandHourly": 1.994281,
-      "spotHourly": 1.064032,
+      "spotHourly": 1.05568,
       "commit1yHourly": 1.256397
     },
     {
@@ -2739,7 +2775,7 @@
       "ramGB": 192,
       "region": "us-east4",
       "onDemandHourly": 3.988562,
-      "spotHourly": 2.128064,
+      "spotHourly": 2.11136,
       "commit1yHourly": 2.512794
     },
     {
@@ -2751,7 +2787,7 @@
       "ramGB": 384,
       "region": "us-east4",
       "onDemandHourly": 7.977124,
-      "spotHourly": 4.256128,
+      "spotHourly": 4.22272,
       "commit1yHourly": 5.025589
     },
     {
@@ -2763,7 +2799,7 @@
       "ramGB": 180,
       "region": "us-east4",
       "onDemandHourly": 4.49993,
-      "spotHourly": 1.86016,
+      "spotHourly": 1.60564,
       "commit1yHourly": 3.105
     },
     {
@@ -2775,7 +2811,7 @@
       "ramGB": 360,
       "region": "us-east4",
       "onDemandHourly": 8.99986,
-      "spotHourly": 3.72032,
+      "spotHourly": 3.21128,
       "commit1yHourly": 6.21
     },
     {
@@ -2787,7 +2823,7 @@
       "ramGB": 720,
       "region": "us-east4",
       "onDemandHourly": 17.99972,
-      "spotHourly": 7.44064,
+      "spotHourly": 6.42256,
       "commit1yHourly": 12.42
     },
     {
@@ -2799,7 +2835,7 @@
       "ramGB": 1440,
       "region": "us-east4",
       "onDemandHourly": 35.99944,
-      "spotHourly": 14.88128,
+      "spotHourly": 12.84512,
       "commit1yHourly": 24.84
     }
   ]
